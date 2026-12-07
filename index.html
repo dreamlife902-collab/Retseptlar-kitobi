@@ -6,7 +6,10 @@
     <meta name="theme-color" content="#153d2b" />
     <meta name="description" content="Onajonimning mehr bilan yozilgan bayram retseptlari kitobi." />
     <script>
-      if (window.location.hostname === 'dreamlife902-collab.github.io') {
+      if (
+        window.location.hostname === 'dreamlife902-collab.github.io'
+        && !window.location.pathname.includes('/dist/')
+      ) {
         const path = window.location.pathname.endsWith('/')
           ? window.location.pathname
           : `${window.location.pathname}/`
